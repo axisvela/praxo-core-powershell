@@ -56,7 +56,7 @@ See the [full PowerShell README](language/powershell/README.md) for complete ins
 | Gemini model | inherited | Uses the C# Core |
 | MCP client | native (C# shared runtime) | `Connect-PraxoMcp`, `Get-PraxoMcpTools`, `Invoke-PraxoMcpTool`; wraps the C# MCP client and stdio/Streamable HTTP transports |
 | Harmovela sink | inherited | Uses the C# Core |
-| OpenTelemetry sink | inherited | Uses the C# Core |
+| OpenTelemetry sink | inherited | Uses the C# Core plus `New-PraxoOtelMetricsOptions`, `New-PraxoOtelMetrics`, and `Send-PraxoOtelFailureMetric` |
 | Subagent delegation | native (synchronous wrapper) | Reuses C# request/result/task types; no asynchronous manager |
 | Retriever | inherited (wrapper) | Wraps C# `Retriever` |
 
