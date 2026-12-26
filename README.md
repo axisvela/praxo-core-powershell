@@ -9,10 +9,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core-ps` |
 | Registry | [PowerShell Gallery](https://www.powershellgallery.com/packages/praxo-core-ps) |
 | Install | `Install-Module praxo-core-ps` |
-| Current version | `0.19.0` |
+| Current version | `0.20.0` |
 | Registry publication | published |
-| Publication status | published 0.19.0; source tag powershell/v0.19.0 |
-| Canonical source tag | [`powershell/v0.19.0`](https://github.com/axisvela/praxo-core/tree/powershell/v0.19.0) |
+| Publication status | published 0.19.0; source tag powershell/v0.20.0 |
+| Canonical source tag | [`powershell/v0.20.0`](https://github.com/axisvela/praxo-core/tree/powershell/v0.20.0) |
 | Tier | Core (.NET) |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/powershell/ |
@@ -108,10 +108,10 @@ Run the checks from `language/powershell`:
 
 ```bash
 dotnet build language/csharp/Praxo.Core/Praxo.Core.csproj -c Release
-dotnet run --project language/csharp/Praxo.Conformance -c Release
-dotnet run --project language/csharp/Praxo.Tests -c Release
+dotnet build language/powershell/Praxo.PowerShell/Praxo.PowerShell.csproj -c Release
 pwsh -NoProfile -File language/powershell/tests/run.ps1
 pwsh -NoProfile -File language/powershell/api-snapshot.ps1 -Check
+python language/powershell/tests/run_spec04_artifact_consumer.py
 ```
 
 This mirror contains the language source and the shared `spec/` vectors, so the implementation can be built and tested here. See [`language/powershell/README.md`](language/powershell/README.md) for the exact commands. The monorepo CI runs conformance, API snapshot, and native tests for this implementation.
