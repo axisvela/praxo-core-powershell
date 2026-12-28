@@ -12,7 +12,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Current version | `0.21.0` |
 | Registry publication | published |
 | Publication status | published 0.20.0; source tag powershell/v0.21.0 |
-| Canonical source tag | [`powershell/v0.21.0`](https://github.com/axisvela/praxo-core/tree/powershell/v0.21.0) |
+| Canonical source tag | `powershell/v0.21.0` (staged, not created) |
 | Tier | Core (.NET) |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/powershell/ |
