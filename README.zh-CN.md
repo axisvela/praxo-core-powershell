@@ -13,7 +13,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `Install-Module praxo-core-ps` |
 | 当前源码版本 | `0.21.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.20.0; source tag powershell/v0.21.0 |
+| 发布状态 | published 0.21.0 on PowerShell Gallery (user-verified page; Publish-Module workflow passed); source tag powershell/v0.21.0 |
 | 规范源码标签 | [`powershell/v0.21.0`](https://github.com/axisvela/praxo-core/tree/powershell/v0.21.0) |
 | 层级 | Core (.NET) |
 | 契约 | `SPEC_VERSION` `0.4.0` |
