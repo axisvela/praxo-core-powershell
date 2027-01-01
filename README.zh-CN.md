@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo-core-ps` |
 | 注册表 | [PowerShell Gallery](https://www.powershellgallery.com/packages/praxo-core-ps) |
 | 安装 | `Install-Module praxo-core-ps` |
-| 当前源码版本 | `0.21.0` |
+| 当前源码版本 | `0.22.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.21.0 on PowerShell Gallery (user-verified page; Publish-Module workflow passed); source tag powershell/v0.21.0 |
-| 规范源码标签 | [`powershell/v0.21.0`](https://github.com/axisvela/praxo-core/tree/powershell/v0.21.0) |
+| 发布状态 | published 0.21.0 on PowerShell Gallery (user-verified page; Publish-Module workflow passed); source tag powershell/v0.22.0 |
+| 规范源码标签 | `powershell/v0.22.0`（暂存，尚未创建） |
 | 层级 | Core (.NET) |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/powershell/) / [English](https://axisvela.github.io/praxo-core/languages/powershell/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ Install-Module praxo-core-ps
 | MCP client | native (C# shared runtime) | `Connect-PraxoMcp`, `Get-PraxoMcpTools`, `Invoke-PraxoMcpTool`; wraps the C# MCP client and stdio/Streamable HTTP transports |
 | Harmovela sink | inherited | Uses the C# Core |
 | OpenTelemetry sink | inherited | Uses the C# Core plus `New-PraxoOtelMetricsOptions`, `New-PraxoOtelMetrics`, and `Send-PraxoOtelFailureMetric` |
-| Subagent delegation | native (synchronous wrapper) | Reuses C# request/result/task types; no asynchronous manager |
+| Subagent delegation | native (C# shared runtime) | Governed 0.4.0 `New-PraxoGovernedDelegation` and helpers; shared C# request/result/task seam; legacy `SubagentManager` removed |
 | Retriever | inherited (wrapper) | Wraps C# `Retriever` |
 
 ## 示例与教程
